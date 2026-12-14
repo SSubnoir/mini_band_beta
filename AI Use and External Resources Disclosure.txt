@@ -1,0 +1,10 @@
+﻿Summary: To my knowledge, I did not seek the help of AI in any manner during this project, but I did have the following sites open for research purposes:
+- https://www.w3schools.com/python/default.asp
+- https://www.geeksforgeeks.org/python/python-gui-tkinter/
+- https://www.pygame.org/docs/ref/mixer.html
+
+
+I would sooner toss myself off of a 12 story building than put myself below the waist of an LLM and ask it to help me learn. I severely object to almost all instances of AI usage in our modern hellscape of a world on ethical grounds related to how much it costs to run datacenters affecting the average person, the handling and collection of training data for models, and the long term environmental impacts of the previously mentioned datacenters, both in their physical locations, and the sourcing of the energy used to run them.
+
+
+Try as I may to scrub every AI feature they keep adding to VSC, it keeps seeping back in like some sort of sick virus.

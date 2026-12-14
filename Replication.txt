@@ -1,0 +1,11 @@
+﻿MiniBand Composer was solely programmed using Python 3.12.4 with additional libraries from Pygame 2.6.1 on macOS Tahoe 26.5.1. Support for any other versions or operating systems apart from those listed above are not guaranteed.
+
+
+Installation and Usage:
+- Installation of an IDE (Integrated Development Environment) may not be required to run the project, but it is recommended, as I have yet to test running the project without one. I prefer working with Visual Studio Code, but any other program such as IntelliJ IDEA Community Edition should also work. Visual Studio Code downloads can be found on their official website here: https://code.visualstudio.com/download
+- Make sure you have a relevant version of python downloaded. Installations can be found on their official website: https://www.python.org/downloads/
+- Once you have python installed, you will also need to install an additional library called Pygame. To do so, open a terminal instance either on your laptop, or in the IDE you downloaded, and follow the instructions on their website here: https://pypi.org/project/pygame/
+- Once python and pygame are installed, you should be able to open the folder you downloaded from my gitHub repository (the folder this file is inside of), and then in the terminal type “python prototype_gui.py” to run the program (a simple gui should open up in a new window)
+- The menu itself is fairly simple to interact with. In the 3 main grids, each small ticker can be toggled on or off to enable a single note. The vertical location of a ticker will indicate the note that plays, while the horizontal location will determine how long until the note is played in the loop. 
+- The rest of the gui features are displayed as 5 buttons in the top left of the window. Play will play every note in the grids that has been enabled on loop. Stop will cancel all note playback. Save will save the current note pattern to a file called “savedSong.txt”. Load will load a saved note pattern from a file given that same name. Clear will remove all notes from the current grids.
+- No additional files should be required to run the program.

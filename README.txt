@@ -1,0 +1,3 @@
+﻿MiniBand Composer Beta: A simple software tool that allows a user to create simple music loops, working with 3 limited sound libraries. The interface supports looped playback and stoppage, alongside saving, loading, and clearing of the written pattern.
+Q. R. Stagner: Lead programmer of MiniBand Composer.
+Free Usage: Anything created with the help of MiniBand Composer Beta is property of the user, and may be used for any and all purposes without permission or a license.
